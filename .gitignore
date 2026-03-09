@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+
+# Data files (large / raw)
+data/raw/permits_raw.csv
+data/raw/zillow_city_zhvi.csv
+data/processed/
+
+# Outputs (keep dashboard, exclude large CSVs)
+outputs/nj_opportunity_ranked.csv
+outputs/_data.json
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,11 @@
+pandas==2.2.2
+requests==2.31.0
+sodapy==2.2.0
+census==0.8.22
+us==3.1.1
+thefuzz==0.22.1
+python-Levenshtein==0.25.1
+tqdm==4.66.4
+numpy==1.26.4
+scikit-learn==1.5.0
+python-dotenv==1.0.1
