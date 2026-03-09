@@ -7,9 +7,13 @@ Set sensitive keys via environment variables; never hardcode them here.
 
 import os
 from pathlib import Path
+from dotenv import load_dotenv
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
 ROOT_DIR        = Path(__file__).resolve().parent.parent
+
+# Load .env from project root (silently ignored if file doesn't exist)
+load_dotenv(ROOT_DIR / ".env")
 DATA_RAW        = ROOT_DIR / "data" / "raw"
 DATA_PROCESSED  = ROOT_DIR / "data" / "processed"
 OUTPUT_DIR      = ROOT_DIR / "outputs"
